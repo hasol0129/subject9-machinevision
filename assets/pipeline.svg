@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600"><defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#e5e7eb" stroke-width="1"/></pattern><style>.run{animation:r 6s linear infinite}@keyframes r{from{transform:translateX(0)}to{transform:translateX(1040px)}}</style></defs>
+<rect width="1200" height="600" rx="18" fill="#f3f4f6"/><rect width="1200" height="600" rx="18" fill="url(#g)" opacity=".7"/>
+<rect x="1" y="1" width="1198" height="598" rx="17" fill="none" stroke="#d1d5db"/>
+<text x="56" y="56" text-anchor="start" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#6b7280">FIG. 2 — 10-DAY INSPECTION PIPELINE</text>
+<text x="1144" y="56" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#6b7280">src/00 — 82</text>
+<text x="56" y="100" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="30" font-weight="800" fill="#111827">규칙 → 학습 → 운영, 하나의 검사 라인.</text>
+<rect x="66" y="150" width="512" height="6" fill="#9ca3af"/>
+<text x="66.0" y="140" text-anchor="start" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#9ca3af">RULE-BASED</text>
+<rect x="622" y="150" width="290" height="6" fill="#ea580c"/>
+<text x="621.5555555555555" y="140" text-anchor="start" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#ea580c">OCR · ANOMALY · LOW-DATA</text>
+<rect x="955" y="150" width="179" height="6" fill="#16a34a"/>
+<text x="954.8888888888889" y="140" text-anchor="start" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#16a34a">MLOPS · SERVICE</text>
+<line x1="60" y1="300" x2="1140" y2="300" stroke="#111827" stroke-width="1.5"/>
+<rect class="run" x="60" y="297" width="40" height="6" fill="#22d3ee"/>
+<circle cx="100" cy="300" r="7" fill="#fff" stroke="#9ca3af" stroke-width="2.5"/>
+<text x="100.0" y="330" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#9ca3af">D01</text>
+<line x1="100" y1="232" x2="100" y2="290" stroke="#d1d5db"/>
+<text x="100" y="204" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="800" fill="#111827">ROI</text>
+<text x="100" y="224" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12" fill="#6b7280">검사 문제 설계</text>
+<circle cx="211" cy="300" r="7" fill="#fff" stroke="#9ca3af" stroke-width="2.5"/>
+<text x="211.11111111111111" y="280" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#9ca3af">D02</text>
+<line x1="211" y1="310" x2="211" y2="366" stroke="#d1d5db"/>
+<text x="211" y="388" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="800" fill="#111827">전처리</text>
+<text x="211" y="408" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12" fill="#6b7280">CLAHE · Otsu</text>
+<circle cx="322" cy="300" r="7" fill="#fff" stroke="#9ca3af" stroke-width="2.5"/>
+<text x="322.22222222222223" y="330" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#9ca3af">D03</text>
+<line x1="322" y1="232" x2="322" y2="290" stroke="#d1d5db"/>
+<text x="322" y="204" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="800" fill="#111827">Contour</text>
+<text x="322" y="224" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12" fill="#6b7280">병뚜껑 규칙</text>
+<text x="322" y="184" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11.5" fill="#111827">FastAPI 실시간</text>
+<circle cx="433" cy="300" r="7" fill="#fff" stroke="#9ca3af" stroke-width="2.5"/>
+<text x="433.33333333333337" y="280" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#9ca3af">D04</text>
+<line x1="433" y1="310" x2="433" y2="366" stroke="#d1d5db"/>
+<text x="433" y="388" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="800" fill="#111827">Matching</text>
+<text x="433" y="408" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12" fill="#6b7280">ORB · SIFT · H</text>
+<text x="433" y="430" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11.5" fill="#111827">inlier ≥ 0.97</text>
+<circle cx="544" cy="300" r="7" fill="#fff" stroke="#9ca3af" stroke-width="2.5"/>
+<text x="544.4444444444445" y="330" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#9ca3af">D05</text>
+<line x1="544" y1="232" x2="544" y2="290" stroke="#d1d5db"/>
+<text x="544" y="204" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="800" fill="#111827">Calibration</text>
+<text x="544" y="224" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12" fill="#6b7280">규칙 freeze</text>
+<text x="544" y="184" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11.5" fill="#111827">NG recall 1.00</text>
+<circle cx="656" cy="300" r="7" fill="#fff" stroke="#ea580c" stroke-width="2.5"/>
+<text x="655.5555555555555" y="280" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#ea580c">D06</text>
+<line x1="656" y1="310" x2="656" y2="366" stroke="#d1d5db"/>
+<text x="656" y="388" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="800" fill="#111827">OCR</text>
+<text x="656" y="408" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12" fill="#6b7280">SN 13자리</text>
+<text x="656" y="430" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11.5" fill="#ea580c">판정 5 / 6</text>
+<circle cx="767" cy="300" r="7" fill="#fff" stroke="#ea580c" stroke-width="2.5"/>
+<text x="766.6666666666667" y="330" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#ea580c">D07</text>
+<line x1="767" y1="232" x2="767" y2="290" stroke="#d1d5db"/>
+<text x="767" y="204" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="800" fill="#111827">Anomaly</text>
+<text x="767" y="224" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12" fill="#6b7280">MVTec bottle</text>
+<text x="767" y="184" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11.5" fill="#ea580c">acc 0.93</text>
+<circle cx="878" cy="300" r="7" fill="#fff" stroke="#ea580c" stroke-width="2.5"/>
+<text x="877.7777777777778" y="280" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#ea580c">D08</text>
+<line x1="878" y1="310" x2="878" y2="366" stroke="#d1d5db"/>
+<text x="878" y="388" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="800" fill="#111827">Few-shot</text>
+<text x="878" y="408" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12" fill="#6b7280">prototype</text>
+<text x="878" y="430" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11.5" fill="#ea580c">acc 0.90 · FP 0</text>
+<circle cx="989" cy="300" r="7" fill="#fff" stroke="#16a34a" stroke-width="2.5"/>
+<text x="988.8888888888889" y="330" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#16a34a">D09</text>
+<line x1="989" y1="232" x2="989" y2="290" stroke="#d1d5db"/>
+<text x="989" y="204" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="800" fill="#111827">MLOps</text>
+<text x="989" y="224" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12" fill="#6b7280">manifest · drift</text>
+<text x="989" y="184" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11.5" fill="#16a34a">hybrid OR 0.90</text>
+<circle cx="1100" cy="300" r="7" fill="#fff" stroke="#16a34a" stroke-width="2.5"/>
+<text x="1100.0" y="280" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#16a34a">D10</text>
+<line x1="1100" y1="310" x2="1100" y2="366" stroke="#d1d5db"/>
+<text x="1100" y="388" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="15" font-weight="800" fill="#111827">Service</text>
+<text x="1100" y="408" text-anchor="middle" font-family="'Pretendard','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif" font-size="12" fill="#6b7280">FastAPI · Web</text>
+<text x="1100" y="430" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11.5" fill="#16a34a">/api/inspect</text>
+<line x1="56" y1="470" x2="1144" y2="470" stroke="#d1d5db"/>
+<text x="56" y="526" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="30" font-weight="700" fill="#ea580c">0.93</text>
+<text x="56" y="552" text-anchor="start" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#6b7280">ANOMALY ACC</text>
+<text x="240" y="526" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="30" font-weight="700" fill="#ea580c">0.94</text>
+<text x="240" y="552" text-anchor="start" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#6b7280">ANOMALY RECALL</text>
+<text x="424" y="526" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="30" font-weight="700" fill="#ea580c">0.90</text>
+<text x="424" y="552" text-anchor="start" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#6b7280">FEW-SHOT ACC</text>
+<text x="608" y="526" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="30" font-weight="700" fill="#16a34a">0</text>
+<text x="608" y="552" text-anchor="start" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#6b7280">FEW-SHOT FP</text>
+<text x="792" y="526" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="30" font-weight="700" fill="#111827">5 / 6</text>
+<text x="792" y="552" text-anchor="start" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#6b7280">OCR 판정</text>
+<text x="976" y="526" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="30" font-weight="700" fill="#ea580c">100%</text>
+<text x="976" y="552" text-anchor="start" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#6b7280">DRIFT FP (조명)</text>
+</svg>
