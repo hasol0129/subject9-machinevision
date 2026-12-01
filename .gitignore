@@ -18,3 +18,5 @@ data/
 __pycache__/
 roi_temp/
 .env
+src/32_day04_challenge.py
+src/39_day05_mini_challenge.py

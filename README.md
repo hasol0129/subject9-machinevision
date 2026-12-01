@@ -78,14 +78,14 @@ flowchart LR
 
 - GrabCut, MeanShift, Template Matching, ORB, SIFT, Homography
 - 이동·회전·축소 조건에서 방법별 강건성 비교
-- `src/24`~`32`
+- `src/24`~`31`
 </details>
 
 <details>
 <summary><b>Day 05 · Calibration과 복합 규칙</b></summary>
 
 - 로고 특징 측정 → 기준값 보정 → 규칙 고정(freeze) → Test 평가 · 실패 분석
-- `src/33`~`39`, `src/day05_logo_features.py`
+- `src/33`~`38`, `src/day05_logo_features.py`
 </details>
 
 <details>
