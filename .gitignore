@@ -7,8 +7,10 @@
 !requirements.txt
 !pyproject.toml
 !uv.lock
-!configs/*.json
+!configs/**/*.json
 !web/*.html
+!day10_service/static/*
+!docs/*.png
 
 .venv/
 data/
