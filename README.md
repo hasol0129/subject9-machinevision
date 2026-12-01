@@ -12,6 +12,8 @@ OpenCV 규칙 기반 검사에서 시작해 OCR · 이상탐지 · Few-shot · M
 
 </div>
 
+<p align="center"><img src="docs/pipeline.png" width="100%" alt="pipeline"/></p>
+
 ---
 
 ## 1. 개요
@@ -58,28 +60,6 @@ flowchart LR
     B3 --> C1 --> C2 --> C3 --> C4
     D1 & D2 --> Core
     C4 --> D3
-```
-
-### 10일 전체 흐름
-
-```mermaid
-flowchart LR
-    subgraph R["Day 01-05 · 규칙 기반"]
-        A[ROI] --> B[전처리<br/>CLAHE · Otsu]
-        B --> C[Contour · 특징점<br/>ORB · SIFT · Homography]
-        C --> D[Calibration<br/>규칙 고정]
-    end
-    subgraph L["Day 06-08 · 문자 · 이상"]
-        E[OCR<br/>SN 13자리]
-        F[Anomaly<br/>정상 기준 threshold]
-        G[One · Few-shot<br/>Cut-Paste 결함 합성]
-    end
-    subgraph O["Day 09-10 · 운영"]
-        H[버전 manifest<br/>재현성 감사]
-        I[Drift · Hybrid]
-        J[FastAPI 서비스]
-    end
-    R --> L --> O
 ```
 
 ---
