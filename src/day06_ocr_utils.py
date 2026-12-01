@@ -669,3 +669,57 @@ def run_ocr(
         lang=rules["ocr_lang"],
         config=config,
     )
+
+def rotate_image(
+    image,
+    angle,
+):
+    # 1. 원본 이미지의 높이와 너비 확인
+    # → 이미지 중심점을 계산하기 위해 사용
+    height, width = (
+        image.shape[:2]
+    )
+
+    # 2. 이미지의 중심 좌표 계산
+    # → 이미지를 중앙을 기준으로 회전하기 위해 사용
+    center = (
+        width / 2,
+        height / 2,
+    )
+
+    # 3. 회전 변환 행렬 생성
+    # → angle: 회전 각도 (양수는 반시계 방향)
+    # → 1.0: 원본 이미지 배율 유지
+    matrix = (
+        cv2.getRotationMatrix2D(
+            center,
+            angle,
+            1.0,
+        )
+    )
+
+    # 4. 이미지 종류에 따라 빈 공간을 채울 흰색 설정
+    # → Grayscale: 255 (흰색)
+    # → 컬러(BGR): (255, 255, 255) (흰색)
+    if image.ndim == 2:
+        border_value = 255
+    else:
+        border_value = (
+            255,
+            255,
+            255,
+        )
+
+    # 5. 이미지 회전 실행 후 결과 반환
+    # → warpAffine(): 회전 행렬을 실제 이미지에 적용
+    # → INTER_LINEAR: 픽셀을 선형 보간
+    # → BORDER_CONSTANT: 회전 후 빈 공간을 지정한 색으로 채움
+    # → 출력 이미지 크기는 원본과 동일하게 유지
+    return cv2.warpAffine(
+        image,
+        matrix,
+        (width, height),
+        flags=cv2.INTER_LINEAR,
+        borderMode=cv2.BORDER_CONSTANT,
+        borderValue=border_value,
+    )
